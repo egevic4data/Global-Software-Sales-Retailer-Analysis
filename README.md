@@ -30,11 +30,11 @@ The analysis of customer purchasing patterns and marketing performance within a 
 ---
 
 ## Insights & Recommendations
+
 #### Chart 1: Customers Loyalty:
-- Insight: Add-on is the strongest initial category for customer progression.
+* **Insight 1:** Add-on is the strongest initial category for customer progression.
 Add-on has the highest number of customers at the measured loyalty stage (488), followed by Design (471) and Analytics (415).
 * **Recommendation:**  The product Management Team should Leverage the Add-on category as the primary entry/onboarding driver for new customers, while establishing immediate cross-sell pathways into Design and Analytics.
-
 * **Insight 2** Project Management and AI Productivity have comparatively fewer loyal customers.
 Project Management (277 or 6.9%) and AI Productivity (288 or 7.2%) have the lowest customer counts among the displayed categories.
 * **Recommendation:** The product Management Team should conduct a retention audit to identify drop-off barriers, launch targeted re-engagement campaigns, and integrate Project Management and AI Productivity features directly into high-traffic core workflows (such as Add-on, Design, or Analytics).
@@ -42,42 +42,36 @@ Project Management (277 or 6.9%) and AI Productivity (288 or 7.2%) have the lowe
 #### Chart 2: Share of Cross-Category Purchases:
 * **Insight 1** Add-on is the leading first-purchased category in co-purchase activity. 
 * **Recommendation:** E-Commerce & Merchandising Team should Position Add-ons as the core "anchor product" in strategic cross-sell strategies, dynamic checkout recommendations, and promotional bundles to maximize multi-product adoption right at the initial purchase point.
-
 * **Insight 2:** Design and Productivity also have strong co-purchase potential.
 Design accounts for about 19.18%, while Productivity accounts for approximately 16.83%. Add-on represents approximately 21.58%, the largest share shown.
-* **Recommendation:** E-Commerce / Merchandising Team should formulate a multi-tier co-purchase strategy that uses Add-on as the primary driver, paired with targeted Design and Productivity cross-sell pathways at checkout and within the product experience.  
-Stakeholder: E-Commerce / Merchandising Team.
-Chart 3: Customer Drop-Off by Software Category.
-Insight 1 – Add-on — 97.9%, Productivity — 91.4%, Analytics — 91.1%, Developer Tools — 90.7%, AI Productivity — 79.4%, AI Tools — 72.4% shows very high drop-off percentages across churn rate by category.
-Recommendation: Head of Customer Success Team should execute an immediate company-wide Retention & Lifecycle Task Force to overhaul post-purchase onboarding, implement usage-driven re-engagement triggers, and audit product-market fit—prioritizing severe drop-offs in core revenue drivers (Add-on, Productivity, and Analytics). 
-Stakeholder:  Head of Customer Success Team.
-Insight 2 – Security (27.8%) and Services (15.3%) show substantially lower drop-off.
-Recommendation: Product Management Team should analyze the core retention drivers of Security and Services, synthesize their best practices across onboarding and feature usage, and leverage them as "anchor retention" categories through product attach programs and cross-category packaging. 
-Stakeholder: Product Management Team.
-Chart 4: Revenue by Acquisition Channel 
-Insight 1 – Organic generates the highest revenue.
+* **Recommendation:** E-Commerce / Merchandising Team should formulate a multi-tier co-purchase strategy that uses Add-on as the primary driver, paired with targeted Design and Productivity cross-sell pathways at checkout and within the product experience.
+  
+#### Chart 3: Customer Drop-Off by Software Category.
+* **Insight 1:** – Add-on — 97.9%, Productivity — 91.4%, Analytics — 91.1%, Developer Tools — 90.7%, AI Productivity — 79.4%, AI Tools — 72.4% shows very high drop-off percentages across churn rate by category.
+* **Recommendation:** Head of Customer Success Team should execute an immediate company-wide Retention & Lifecycle Task Force to overhaul post-purchase onboarding, implement usage-driven re-engagement triggers, and audit product-market fit—prioritizing severe drop-offs in core revenue drivers (Add-on, Productivity, and Analytics
+* **Insight 2:** – Security (27.8%) and Services (15.3%) show substantially lower drop-off.
+* **Recommendation:** Product Management Team should analyze the core retention drivers of Security and Services, synthesize their best practices across onboarding and feature usage, and leverage them as "anchor retention" categories through product attach programs and cross-category packaging.
+   
+####Chart 4: Revenue by Acquisition Channel 
+* **Insight 1:** – Organic generates the highest revenue.
 Organic contributes approximately $9.0M, substantially higher than the other channels.
-Recommendation: Protect, optimize, and expand the high-performing Organic revenue channel by scaling SEO and content infrastructure, doubling down on high-intent search keywords, and creating organic-to-paid feedback loops to lower overall acquisition costs.
-Stakeholder: Marketing Department.
-Insight 2 – Retail Media generates the lowest revenue.
+* **Recommendation:** Protect, optimize, and expand the high-performing Organic revenue channel by scaling SEO and content infrastructure, doubling down on high-intent search keywords, and creating organic-to-paid feedback loops to lower overall acquisition costs.
+* **Insight 2:** – Retail Media generates the lowest revenue.
 Retail Media contributes approximately $1.4M, making it the weakest revenue contributor among the displayed channels.
-Recommendation: Conduct a comprehensive Return on Ad Spend (ROAS) performance audit on the Retail Media channel to determine whether to pivot, reallocate budget to higher-converting channels (like Organic), or restructure retail media partnerships and targeting strategies.
-Stakeholder: Marketing Department.
-Chart 5: Promotional Discount vs. Customer Repeat Purchases Metrics 
-Insight 1 – Website has the strongest repeat-customer performance.
-Website records approximately 3,851 repeat customers out of 3,974 customers, which is a very high repeat-customer proportion.
-Recommendation: Treat the Website as the flagship hub for customer retention, account expansion, and portal-driven customer lifetime value (LTV)—while optimizing first-time visitor acquisition to capitalize on this ultra-high repeat conversion rate.
-Stakeholder: Product Management Team. 
+* **Recommendation:** Conduct a comprehensive Return on Ad Spend (ROAS) performance audit on the Retail Media channel to determine whether to pivot, reallocate budget to higher-converting channels (like Organic), or restructure retail media partnerships and targeting strategies.
 
-Insight 2 – Website also has the highest discount and revenue values.
+####Chart 5: Promotional Discount vs. Customer Repeat Purchases Metrics 
+* **Insight 1:** – Website has the strongest repeat-customer performance.
+Website records approximately 3,851 repeat customers out of 3,974 customers, which is a very high repeat-customer proportion.
+* **Recommendation:** Treat the Website as the flagship hub for customer retention, account expansion, and portal-driven customer lifetime value (LTV)—while optimizing first-time visitor acquisition to capitalize on this ultra-high repeat conversion rate.
+* **Insight 2:** – Website also has the highest discount and revenue values.
 It records approximately $566K in discounts and $14.42M in net revenue.
-Recommendation: Protect the Website's leading revenue performance while optimizing discounting strategies—shifting from broad margin-eroding promotions to targeted, behavior-driven incentives (such as threshold-based bundles and high-margin product cross-sells). 
-Stakeholder: Product Management Team.
-Chart 6: Repeat Customers by Category 
-Insight 1 – Design has the highest number of repeat customers.
+* **Recommendation:** Protect the Website's leading revenue performance while optimizing discounting strategies—shifting from broad margin-eroding promotions to targeted, behavior-driven incentives (such as threshold-based bundles and high-margin product cross-sells).
+
+####Chart 6: Repeat Customers by Category 
+* **Insight 1:** – Design has the highest number of repeat customers.
 Design leads with approximately 1,698 repeat customers, followed by Add-on at 1,611.
-Recommendation: The Product Management Team should capitalize on Design as the primary engine for long-term customer engagement by creating specialized post-purchase feature expansion tracks, loyalty incentives, and targeted cross-sell workflows into complementary categories like Analytics and Productivity. 
-Stakeholder: Product Management Team.
-Insight 2 – Support and Project Management have the weakest repeat-customer volumes.
+* **Recommendation:** The Product Management Team should capitalize on Design as the primary engine for long-term customer engagement by creating specialized post-purchase feature expansion tracks, loyalty incentives, and targeted cross-sell workflows into complementary categories like Analytics and Productivity. 
+* **Insight 2:** – Support and Project Management have the weakest repeat-customer volumes.
 Support has approximately 655, while Project Management has approximately 676 repeat customers. 
-Recommendation: Redesign post-purchase engagement workflows and service delivery models for Support and Project Management to bridge the gap between initial adoption and ongoing value realization.
+* **Recommendation:** Redesign post-purchase engagement workflows and service delivery models for Support and Project Management to bridge the gap between initial adoption and ongoing value realization.
