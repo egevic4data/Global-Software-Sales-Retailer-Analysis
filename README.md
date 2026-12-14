@@ -2,6 +2,30 @@
 
 ## Overview
 The analysis of customer purchasing patterns and marketing performance within a global multi-category software marketplace. By leveraging historical transaction logs, acquisition data, and promotional metrics, the project maps the complete customer journey from first-touch attribution to repeat software adoption.
+---
+## About the Dataset
+
+This dataset was downloaded from SAAS website in the Kaggle.
+A.	Number of Rows before cleaning: The Dataset contains a total of the following rows:
+(i). Events Table = 480361 Rows; Valid rows 48000, Blank rows 361.
+(ii). Product Table = 101
+(iii). Customers = 4000
+(iv). Data Dictionary = 40
+B.  Number of Columns before cleaning: The Dataset contains a total of the following columns:
+(i).   Events Table = 23
+(ii).  Products = 4
+(iii). Customers = 10
+(iv). Data Dictionary = 2
+The Dataset is made up of four (4) tables (Thus; Events, Products, Customers and Data Dictionary) with Headers, Rows and Columns. The following are the key columns: 
+a). Customer ID
+b). Event ID, Event Type
+c). Chanel 
+d). Product ID
+e). Region
+f). Event Type.
+g). Product Name
+h). Acquisition Channel.
+
 
 ---
 
