@@ -39,14 +39,14 @@ Add-on has the highest number of customers at the measured loyalty stage (488), 
 Project Management (277 or 6.9%) and AI Productivity (288 or 7.2%) have the lowest customer counts among the displayed categories.
 * **Recommendation:** The product Management Team should conduct a retention audit to identify drop-off barriers, launch targeted re-engagement campaigns, and integrate Project Management and AI Productivity features directly into high-traffic core workflows (such as Add-on, Design, or Analytics).
 
-#### Chart 2: Share of Cross-Category Purchases:
+####Chart 2: Share of Cross-Category Purchases:
 * **Insight 1** Add-on is the leading first-purchased category in co-purchase activity. 
 * **Recommendation:** E-Commerce & Merchandising Team should Position Add-ons as the core "anchor product" in strategic cross-sell strategies, dynamic checkout recommendations, and promotional bundles to maximize multi-product adoption right at the initial purchase point.
 * **Insight 2:** Design and Productivity also have strong co-purchase potential.
 Design accounts for about 19.18%, while Productivity accounts for approximately 16.83%. Add-on represents approximately 21.58%, the largest share shown.
 * **Recommendation:** E-Commerce / Merchandising Team should formulate a multi-tier co-purchase strategy that uses Add-on as the primary driver, paired with targeted Design and Productivity cross-sell pathways at checkout and within the product experience.
   
-#### Chart 3: Customer Drop-Off by Software Category.
+####Chart 3: Customer Drop-Off by Software Category.
 * **Insight 1:** – Add-on — 97.9%, Productivity — 91.4%, Analytics — 91.1%, Developer Tools — 90.7%, AI Productivity — 79.4%, AI Tools — 72.4% shows very high drop-off percentages across churn rate by category.
 * **Recommendation:** Head of Customer Success Team should execute an immediate company-wide Retention & Lifecycle Task Force to overhaul post-purchase onboarding, implement usage-driven re-engagement triggers, and audit product-market fit—prioritizing severe drop-offs in core revenue drivers (Add-on, Productivity, and Analytics
 * **Insight 2:** – Security (27.8%) and Services (15.3%) show substantially lower drop-off.
