@@ -106,6 +106,6 @@ Support has approximately 655, while Project Management has approximately 676 re
 
   ## OVERALL SUMMARY OF RECOMMENDATIONS
 
-A short summary of all strategic recommendations across Customers Loyalty, Share of Cross-Category Purchases, Customer Drop-Off by Software Category, Revenue by Acquisition Channel, Promotional Discount vs. Customer Repeat Purchases Metrics, and Repeat Customers by Category.
+A summary of all strategic recommendations across Customers Loyalty, Share of Cross-Category Purchases, Customer Drop-Off by Software Category, Revenue by Acquisition Channel, Promotional Discount vs. Customer Repeat Purchases Metrics, and Repeat Customers by Category.
 To maximize growth and retention, leverage Add-on as the primary customer entry point with automated checkout cross-sells and bundles linking to high-repeat categories like Design and Productivity, while anchoring high-churn products (Add-on, Analytics, AI, and Project Management) with sticky, low-churn offerings like Security and Services alongside redesigned onboarding and proactive Support advisory. Concurrently, scale high-converting Organic content ($9.0M) by reallocating underperforming Retail Media spend, and protect gross margins on the flagship Website channel ($14.42M revenue, 96.9% repeat rate) by upgrading self-service account portals and replacing broad site-wide promotions ($566K) with targeted, spend-threshold incentives—executed collaboratively across Product Management, Growth Marketing, Customer Success, E-Commerce, and Revenue Operations. 
 
