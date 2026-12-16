@@ -6,8 +6,8 @@ The analysis of customer purchasing patterns and marketing performance within a 
 ---
 
 ## About the Dataset
+The dataset is an e-commerce customer journey dataset from Kaggle and was designed to analyze customer acquisition, purchasing behavior, retention, and churn across a SaaS marketplace. The dataset contains customer transaction records, product information, acquisition channels, and promotional campaigns from a global software retailer.  Which enables tracking of customers throughout their journey—from sign-up and first purchase to repeat purchases and loyal customer status.
 
-##### This dataset was downloaded from SAAS website in the Kaggle.
 ##### A.	Number of Rows before cleaning: The Dataset contains a total of the following rows:
 - (i). Events Table = 480361 Rows; Valid rows 48000, Blank rows 361.
 - (ii). Product Table = 101
