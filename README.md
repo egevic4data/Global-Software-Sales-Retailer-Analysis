@@ -35,7 +35,7 @@ The analysis of customer purchasing patterns and marketing performance within a 
 - Excel (Data Cleaning).
 - Power BI: Dashboard visualization and interactive analysis.
 -	Power Query (Data extraction and transformation)
--	Using DAX to create calculated measures and metrics.
+-	DAX-created calculated columns and measures.
 
 ---
 
