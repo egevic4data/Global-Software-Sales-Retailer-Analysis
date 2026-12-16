@@ -1,4 +1,4 @@
-# Global-Software-Sales-Retailer-Analysis
+# Global-Software-Retail-Analysis
 
 ## Overview
 The analysis of customer purchasing patterns and marketing performance within a global multi-category software marketplace. By leveraging historical transaction logs, acquisition data, and promotional metrics, the project maps the complete customer journey from first-touch attribution to repeat software adoption.
@@ -47,7 +47,7 @@ The analysis of customer purchasing patterns and marketing performance within a 
 - Created calculated columns and measures using Dax in Power BI for the Analysis.
 - Connected Dimension Tables for Customers, Products, and Marketing Campaigns.
 - Built relationship paths to perform Cross-Category Purchasing Trends and cohort modeling without ambiguity.
-- Built measures calculating the average customer life time value, as well as repeat customers by product category.
+- Built measures and calculating the average customer life time value, as well as repeat customers by product category.
 - Calculated overall campaign revenue uplift, and revenue generated per acquisition channel (e.g., Organic, Paid Search, Email, Affiliate).
 - Built an executive overview of KPIs showing total revenue, active customers, repeat purchase rate, and total customer drop-offs.
 - Created cohort matrix visualization showing promotional discounts vs repeat purchase behavior.
