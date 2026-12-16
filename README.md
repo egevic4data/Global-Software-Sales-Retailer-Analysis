@@ -18,7 +18,8 @@ The analysis of customer purchasing patterns and marketing performance within a 
 - (ii).  Products = 4
 - (iii). Customers = 10
 - (iv). Data Dictionary = 2
-##### The Dataset is made up of four (4) tables (Thus; Events, Products, Customers and Data Dictionary) with Headers, Rows and Columns. ##### The following are the key columns: 
+##### The Dataset is made up of four (4) tables (Thus; Events, Products, Customers and Data Dictionary) with Headers, Rows and Columns.
+##### The following are the key columns: 
 - a). Customer ID
 - b). Event ID, Event Type
 - c). Chanel 
@@ -27,7 +28,6 @@ The analysis of customer purchasing patterns and marketing performance within a 
 - f). Event Type.
 - g). Product Name
 - h). Acquisition Channel.
-
 
 ---
 
