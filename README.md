@@ -109,6 +109,14 @@ Support has approximately 655, while Project Management has approximately 676 re
 A summary of all strategic recommendations across Customers Loyalty, Share of Cross-Category Purchases, Customer Drop-Off by Software Category, Revenue by Acquisition Channel, Promotional Discount vs. Customer Repeat Purchases Metrics, and Repeat Customers by Category.
 To maximize growth and retention, leverage Add-on as the primary customer entry point with automated checkout cross-sells and bundles linking to high-repeat categories like Design and Productivity, while anchoring high-churn products (Add-on, Analytics, AI, and Project Management) with sticky, low-churn offerings like Security and Services alongside redesigned onboarding and proactive Support advisory. Concurrently, scale high-converting Organic content ($9.0M) by reallocating underperforming Retail Media spend, and protect gross margins on the flagship Website channel ($14.42M revenue, 96.9% repeat rate) by upgrading self-service account portals and replacing broad site-wide promotions ($566K) with targeted, spend-threshold incentives—executed collaboratively across Product Management, Growth Marketing, Customer Success, E-Commerce, and Revenue Operations. 
 
+## SUMMARY
+
+The above analysis focused on four key areas of business performance:
+- Sales Volume: Total orders, repeat purchases, and cross-category transactions to understand sales activity and customer buying frequency.
+- Revenue: Total net revenue, revenue by acquisition channel, and regional market segmentation to understand where the business generates income.
+- Customer Behavior: Customer loyalty, repeat customers, customer lifetime value, purchasing stages, and customer drop-offs to understand customer retention and purchasing patterns.
+- Product Performance: Product categories, repeat purchases by category, cross-category purchases, and category drop-offs to identify popular products and areas for improvement.
+
 ## Conclusion
 
 This analysis provides a detailed view of the customers journey and product performance across multiple dimensions. The insights gained and recommendations addressed specific business questions and could guide the stakeholders to make an actionable decision.
