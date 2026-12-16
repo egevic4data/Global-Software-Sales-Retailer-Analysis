@@ -7,8 +7,8 @@ The analysis of customer purchasing patterns and marketing performance within a 
 
 ## About the Dataset
 
-This dataset was downloaded from SAAS website in the Kaggle.
-A.	Number of Rows before cleaning: The Dataset contains a total of the following rows:
+######This dataset was downloaded from SAAS website in the Kaggle.
+######A.	Number of Rows before cleaning: The Dataset contains a total of the following rows:
 - (i). Events Table = 480361 Rows; Valid rows 48000, Blank rows 361.
 - (ii). Product Table = 101
 - (iii). Customers = 4000
