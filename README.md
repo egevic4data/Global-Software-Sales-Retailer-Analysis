@@ -31,6 +31,8 @@ The dataset is an e-commerce customer journey dataset from Kaggle and was design
 
 ---
 
+## The business questions
+
 ## Tools Used
 - Excel (Data Cleaning).
 - Power BI: Dashboard visualization and interactive analysis.
