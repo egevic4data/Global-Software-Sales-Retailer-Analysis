@@ -63,6 +63,27 @@ The dataset is an e-commerce customer journey dataset from Kaggle and was design
 
 ---
 
+## Data Visualization/Dashboard
+
+Page - 1
+Headline: Global Software Retailer: Sales, Customer Loyalty & Purchase Behavior Analysis
+KPI Cards: Total Net Revenue, Total Orders, Total Co-Purchases Transactions, Avg Customer Lifetime Value.
+Slicer: Region
+Charts:
+1.	Column Chart - Customers Loyalty 
+2.	Donut Chart - Share of Cross-Category Purchases 
+3.	Funnel Chart - Customer Drop-Off by Software Category 
+
+Page - 2
+Headline: Global Software Retailer: Revenue & Customer Retention Drivers
+KPI Cards: Total Discounts Granted, Total Customer Drop-Offs.
+Slicer: Channel 
+Charts:
+1.	Line Chart - Revenue by Acquisition Channel 
+2.	Matrix - Promotional Discounts vs. Customer Repeat Purchases Metrics
+3.	Column Chart - Repeat Customers by Category.
+
+
 ## Insights & Recommendations
 
 #### Chart 1: Customers Loyalty:
