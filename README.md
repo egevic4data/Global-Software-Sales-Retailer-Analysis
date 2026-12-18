@@ -33,6 +33,12 @@ The dataset is an e-commerce customer journey dataset from Kaggle and was design
 
 ## The business questions
 
+-	Which software category acts as the best "hook" for long-term customer loyalty?
+-	At what specific point in the customer journey do we experience the highest drop-off (churn) rate?
+-	Which marketing acquisition channel yields the highest Customer Lifetime Value (CLV) relative to its cost.
+-	Do promotional discounts successfully convert buyers into full-paying repeat customers, or do they just attract "one-and-done" bargain hunters. 
+-	What are the most common software product combinations bought together?
+
 ## Tools Used
 - Excel (Data Cleaning).
 - Power BI: Dashboard visualization and interactive analysis.
