@@ -74,10 +74,10 @@ Charts:
 2.	Donut Chart - Share of Cross-Category Purchases 
 3.	Funnel Chart - Customer Drop-Off by Software Category 
 
-Page - 2
-Headline: Global Software Retailer: Revenue & Customer Retention Drivers
-KPI Cards: Total Discounts Granted, Total Customer Drop-Offs.
-Slicer: Channel 
+##### Page - 2 Headline: Global Software Retailer: Revenue & Customer Retention Drivers
+- KPI Cards: Total Discounts Granted, Total Customer Drop-Offs.
+- Slicer: Channel
+
 Charts:
 1.	Line Chart - Revenue by Acquisition Channel 
 2.	Matrix - Promotional Discounts vs. Customer Repeat Purchases Metrics
