@@ -101,13 +101,13 @@ Project Management (277 or 6.9%) and AI Productivity (288 or 7.2%) have the lowe
 Design accounts for about 19.18%, while Productivity accounts for approximately 16.83%. Add-on represents approximately 21.58%, the largest share shown.
 * **Recommendation:** E-Commerce / Merchandising Team should formulate a multi-tier co-purchase strategy that uses Add-on as the primary driver, paired with targeted Design and Productivity cross-sell pathways at checkout and within the product experience.
   
-#### Chart 3: Customer Drop-Off by Software Category.
+#### Chart 3: Customer Drop-Off by Software Category:
 * **Insight 1:** – Add-on — 97.9%, Productivity — 91.4%, Analytics — 91.1%, Developer Tools — 90.7%, AI Productivity — 79.4%, AI Tools — 72.4% shows very high drop-off percentages across churn rate by category.
 * **Recommendation:** Head of Customer Success Team should execute an immediate company-wide Retention & Lifecycle Task Force to overhaul post-purchase onboarding, implement usage-driven re-engagement triggers, and audit product-market fit—prioritizing severe drop-offs in core revenue drivers (Add-on, Productivity, and Analytics
 * **Insight 2:** – Security (27.8%) and Services (15.3%) show substantially lower drop-off.
 * **Recommendation:** Product Management Team should analyze the core retention drivers of Security and Services, synthesize their best practices across onboarding and feature usage, and leverage them as "anchor retention" categories through product attach programs and cross-category packaging.
    
-#### Chart 4: Revenue by Acquisition Channel 
+#### Chart 4: Revenue by Acquisition Channel:
 * **Insight 1:** – Organic generates the highest revenue.
 Organic contributes approximately $9.0M, substantially higher than the other channels.
 * **Recommendation:** Protect, optimize, and expand the high-performing Organic revenue channel by scaling SEO and content infrastructure, doubling down on high-intent search keywords, and creating organic-to-paid feedback loops to lower overall acquisition costs.
@@ -115,7 +115,7 @@ Organic contributes approximately $9.0M, substantially higher than the other cha
 Retail Media contributes approximately $1.4M, making it the weakest revenue contributor among the displayed channels.
 * **Recommendation:** Conduct a comprehensive Return on Ad Spend (ROAS) performance audit on the Retail Media channel to determine whether to pivot, reallocate budget to higher-converting channels (like Organic), or restructure retail media partnerships and targeting strategies.
 
-#### Chart 5: Promotional Discount vs. Customer Repeat Purchases Metrics 
+#### Chart 5: Promotional Discount vs. Customer Repeat Purchases Metrics: 
 * **Insight 1:** – Website has the strongest repeat-customer performance.
 Website records approximately 3,851 repeat customers out of 3,974 customers, which is a very high repeat-customer proportion.
 * **Recommendation:** Treat the Website as the flagship hub for customer retention, account expansion, and portal-driven customer lifetime value (LTV)—while optimizing first-time visitor acquisition to capitalize on this ultra-high repeat conversion rate.
@@ -123,7 +123,7 @@ Website records approximately 3,851 repeat customers out of 3,974 customers, whi
 It records approximately $566K in discounts and $14.42M in net revenue.
 * **Recommendation:** Protect the Website's leading revenue performance while optimizing discounting strategies—shifting from broad margin-eroding promotions to targeted, behavior-driven incentives (such as threshold-based bundles and high-margin product cross-sells).
 
-#### Chart 6: Repeat Customers by Category 
+#### Chart 6: Repeat Customers by Category:
 * **Insight 1:** – Design has the highest number of repeat customers.
 Design leads with approximately 1,698 repeat customers, followed by Add-on at 1,611.
 * **Recommendation:** The Product Management Team should capitalize on Design as the primary engine for long-term customer engagement by creating specialized post-purchase feature expansion tracks, loyalty incentives, and targeted cross-sell workflows into complementary categories like Analytics and Productivity. 
