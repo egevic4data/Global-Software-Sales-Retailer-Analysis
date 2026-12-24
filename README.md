@@ -1,7 +1,7 @@
 # Global-Software-Retailer-Analysis
 
 ## Overview
-The analysis of customer purchasing patterns and marketing performance within a global multi-category software marketplace. By leveraging historical transaction logs, acquisition data, and promotional metrics, the project maps the complete customer journey from first-touch attribution to repeat software adoption.
+The analysis focuses on customer purchasing patterns and marketing performance within a global multi-category software marketplace. By leveraging historical transaction logs, acquisition data, and promotional metrics, the project maps the complete customer journey from first-touch attribution to repeat software adoption.
 
 ---
 
