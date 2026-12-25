@@ -31,7 +31,7 @@ The dataset is an e-commerce customer journey dataset from Kaggle and was design
 
 ---
 
-## The business questions
+## The Business Questions
 
 -	Which software category acts as the best "hook" for long-term customer loyalty?
 -	At what specific point in the customer journey do we experience the highest drop-off (churn) rate?
